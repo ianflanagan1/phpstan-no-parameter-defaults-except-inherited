@@ -1,0 +1,5 @@
+services:
+    -
+        class: IanFlanagan\PhpstanRules\NoParameterDefaultsExceptInherited\NoParameterDefaultsExceptInheritedRule
+        tags:
+            - phpstan.rules.rule
